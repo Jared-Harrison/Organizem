@@ -1,0 +1,22 @@
+# Ignore build folders
+code/build/
+*.o
+*.obj
+*.exe
+*.log
+
+# Ignore Qt Creator user files
+*.user
+*.user.* 
+*.moc
+*.qrc.cpp
+
+# Ignore temporary files
+*.tmp
+*.swp
+
+*.user
+.qtcreator/
+
+build/
+code/build/
