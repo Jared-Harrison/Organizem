@@ -1,6 +1,11 @@
+
+
 # Storage Analyzer
 
 A Qt-based desktop application for visualizing and managing disk storage usage with an interactive pie chart interface.
+
+## Video explaination link:
+https://www.youtube.com/watch?v=N8QbCLIpLPw
 
 ## Features
 
@@ -40,6 +45,4 @@ Classes are prepared for future implementation:
 - **FileSearcher** - Search for files by name, size, type
 - **FileFilter** - Filter and sort file lists
 
-## Future Features
-Video explaination link:
-https://www.youtube.com/watch?v=N8QbCLIpLPw
+
